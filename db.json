@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "name": "Ram",
+      "email": "ram@gmail.com",
+      "password": "123456",
+      "confirmPassword": "123456",
+      "dob": "2026-04-28",
+      "gender": "male",
+      "contact": "1234567890",
+      "role": "job seeker",
+      "id": "VrBUgm8hXkM"
+    },
+    {
+      "name": "Ravi",
+      "email": "ravi@gmail.com",
+      "password": "123456",
+      "confirmPassword": "123456",
+      "dob": "2026-04-28",
+      "gender": "male",
+      "contact": "1234567890",
+      "role": "job seeker",
+      "id": "mtcgeEqBjEU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
