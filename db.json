@@ -23,5 +23,15 @@
       "id": "mtcgeEqBjEU"
     }
   ],
+  "jobs": [
+    {
+      "companyName": "TCS",
+      "jobRole": "Software Developer",
+      "salary": "6lpa",
+      "skills": "Html, Css, Js, React, Java, Python, Spring, SpringBoot",
+      "experience": "Fresher",
+      "id": "kwTofHLYfTE"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
